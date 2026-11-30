@@ -8,11 +8,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/sahil-raj2712/DSA/tree/master/0001-two-sum) |
 | [0039-combination-sum](https://github.com/sahil-raj2712/DSA/tree/master/0039-combination-sum) |
+| [0594-longest-harmonious-subsequence](https://github.com/sahil-raj2712/DSA/tree/master/0594-longest-harmonious-subsequence) |
 | [0908-smallest-range-i](https://github.com/sahil-raj2712/DSA/tree/master/0908-smallest-range-i) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sahil-raj2712/DSA/tree/master/0001-two-sum) |
+| [0594-longest-harmonious-subsequence](https://github.com/sahil-raj2712/DSA/tree/master/0594-longest-harmonious-subsequence) |
 ## Math
 |  |
 | ------- |
@@ -47,4 +49,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0199-binary-tree-right-side-view](https://github.com/sahil-raj2712/DSA/tree/master/0199-binary-tree-right-side-view) |
+## Sliding Window
+|  |
+| ------- |
+| [0594-longest-harmonious-subsequence](https://github.com/sahil-raj2712/DSA/tree/master/0594-longest-harmonious-subsequence) |
+## Sorting
+|  |
+| ------- |
+| [0594-longest-harmonious-subsequence](https://github.com/sahil-raj2712/DSA/tree/master/0594-longest-harmonious-subsequence) |
+## Counting
+|  |
+| ------- |
+| [0594-longest-harmonious-subsequence](https://github.com/sahil-raj2712/DSA/tree/master/0594-longest-harmonious-subsequence) |
 <!---LeetCode Topics End-->
