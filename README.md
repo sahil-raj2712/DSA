@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/sahil-raj2712/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/sahil-raj2712/DSA/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/sahil-raj2712/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sahil-raj2712/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Tree
 |  |
@@ -109,4 +110,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/sahil-raj2712/DSA/tree/master/3884-first-matching-character-from-both-ends) |
+## Stack
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/sahil-raj2712/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Simulation
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/sahil-raj2712/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
