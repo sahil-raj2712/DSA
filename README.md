@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/sahil-raj2712/DSA/tree/master/0039-combination-sum) |
 | [0594-longest-harmonious-subsequence](https://github.com/sahil-raj2712/DSA/tree/master/0594-longest-harmonious-subsequence) |
 | [0908-smallest-range-i](https://github.com/sahil-raj2712/DSA/tree/master/0908-smallest-range-i) |
+| [2097-valid-arrangement-of-pairs](https://github.com/sahil-raj2712/DSA/tree/master/2097-valid-arrangement-of-pairs) |
 ## Hash Table
 |  |
 | ------- |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0199-binary-tree-right-side-view](https://github.com/sahil-raj2712/DSA/tree/master/0199-binary-tree-right-side-view) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/sahil-raj2712/DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/sahil-raj2712/DSA/tree/master/2097-valid-arrangement-of-pairs) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -98,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/sahil-raj2712/DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/sahil-raj2712/DSA/tree/master/2097-valid-arrangement-of-pairs) |
 ## Topological Sort
 |  |
 | ------- |
@@ -118,4 +121,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sahil-raj2712/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/sahil-raj2712/DSA/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/sahil-raj2712/DSA/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/sahil-raj2712/DSA/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
