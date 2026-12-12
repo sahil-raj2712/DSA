@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/sahil-raj2712/DSA/tree/master/0001-two-sum) |
 | [0039-combination-sum](https://github.com/sahil-raj2712/DSA/tree/master/0039-combination-sum) |
+| [0189-rotate-array](https://github.com/sahil-raj2712/DSA/tree/master/0189-rotate-array) |
 | [0485-max-consecutive-ones](https://github.com/sahil-raj2712/DSA/tree/master/0485-max-consecutive-ones) |
 | [0594-longest-harmonious-subsequence](https://github.com/sahil-raj2712/DSA/tree/master/0594-longest-harmonious-subsequence) |
 | [0704-binary-search](https://github.com/sahil-raj2712/DSA/tree/master/0704-binary-search) |
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/sahil-raj2712/DSA/tree/master/0189-rotate-array) |
 | [0263-ugly-number](https://github.com/sahil-raj2712/DSA/tree/master/0263-ugly-number) |
 | [0908-smallest-range-i](https://github.com/sahil-raj2712/DSA/tree/master/0908-smallest-range-i) |
 | [1201-ugly-number-iii](https://github.com/sahil-raj2712/DSA/tree/master/1201-ugly-number-iii) |
@@ -120,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/sahil-raj2712/DSA/tree/master/0189-rotate-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sahil-raj2712/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/sahil-raj2712/DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
