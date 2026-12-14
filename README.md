@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0594-longest-harmonious-subsequence](https://github.com/sahil-raj2712/DSA/tree/master/0594-longest-harmonious-subsequence) |
 | [0704-binary-search](https://github.com/sahil-raj2712/DSA/tree/master/0704-binary-search) |
 | [0908-smallest-range-i](https://github.com/sahil-raj2712/DSA/tree/master/0908-smallest-range-i) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/sahil-raj2712/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/sahil-raj2712/DSA/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/sahil-raj2712/DSA/tree/master/2256-minimum-average-difference) |
 ## Hash Table
@@ -150,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/sahil-raj2712/DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/sahil-raj2712/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Greedy
 |  |
 | ------- |
@@ -158,4 +160,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/sahil-raj2712/DSA/tree/master/2256-minimum-average-difference) |
+## Matrix
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/sahil-raj2712/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
