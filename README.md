@@ -53,10 +53,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0199-binary-tree-right-side-view](https://github.com/sahil-raj2712/DSA/tree/master/0199-binary-tree-right-side-view) |
+| [0572-subtree-of-another-tree](https://github.com/sahil-raj2712/DSA/tree/master/0572-subtree-of-another-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0199-binary-tree-right-side-view](https://github.com/sahil-raj2712/DSA/tree/master/0199-binary-tree-right-side-view) |
+| [0572-subtree-of-another-tree](https://github.com/sahil-raj2712/DSA/tree/master/0572-subtree-of-another-tree) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/sahil-raj2712/DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2097-valid-arrangement-of-pairs](https://github.com/sahil-raj2712/DSA/tree/master/2097-valid-arrangement-of-pairs) |
 ## Breadth-First Search
@@ -68,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0199-binary-tree-right-side-view](https://github.com/sahil-raj2712/DSA/tree/master/0199-binary-tree-right-side-view) |
+| [0572-subtree-of-another-tree](https://github.com/sahil-raj2712/DSA/tree/master/0572-subtree-of-another-tree) |
 ## Sliding Window
 |  |
 | ------- |
@@ -166,4 +169,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/sahil-raj2712/DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## String Matching
+|  |
+| ------- |
+| [0572-subtree-of-another-tree](https://github.com/sahil-raj2712/DSA/tree/master/0572-subtree-of-another-tree) |
+## Hash Function
+|  |
+| ------- |
+| [0572-subtree-of-another-tree](https://github.com/sahil-raj2712/DSA/tree/master/0572-subtree-of-another-tree) |
 <!---LeetCode Topics End-->
